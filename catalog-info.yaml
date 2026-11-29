@@ -1,0 +1,38 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: orders-service
+  title: Orders Service
+  description: Takes customer orders - reserves stock with inventory and charges with payments
+  annotations:
+    github.com/project-slug: vrabbi/aice-orders-service
+    backstage.io/kubernetes-id: orders-service
+    aice.io/runtime: eks
+    aice.io/capabilities: place order, cancel order, order history, checkout
+  tags: [typescript, express, eks]
+  links:
+    - url: https://github.com/vrabbi/aice-orders-service
+      title: Repository
+spec:
+  type: service
+  lifecycle: production
+  owner: team-orders
+  system: shopflow
+  providesApis: [orders-api]
+  consumesApis: [inventory-api, payments-api]
+---
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: orders-api
+  title: Orders API
+  description: Create, read and cancel customer orders.
+  annotations:
+    aice.io/base-url-env: ORDERS_API_URL
+spec:
+  type: openapi
+  lifecycle: production
+  owner: team-orders
+  system: shopflow
+  definition:
+    $text: ./openapi.yaml
