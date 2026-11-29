@@ -5,13 +5,13 @@ metadata:
   title: Orders Service
   description: Takes customer orders - reserves stock with inventory and charges with payments
   annotations:
-    github.com/project-slug: vrabbi/aice-orders-service
+    github.com/project-slug: vrabbi-backstage/aice-orders-service
     backstage.io/kubernetes-id: orders-service
     aice.io/runtime: eks
     aice.io/capabilities: place order, cancel order, order history, checkout
   tags: [typescript, express, eks]
   links:
-    - url: https://github.com/vrabbi/aice-orders-service
+    - url: https://github.com/vrabbi-backstage/aice-orders-service
       title: Repository
 spec:
   type: service

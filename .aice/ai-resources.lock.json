@@ -48,7 +48,7 @@
     "airesource:default/aws-tagging-policy": {
       "name": "aws-tagging-policy",
       "type": "rule",
-      "version": "fe29d13cb40a",
+      "version": "979eb513a86f",
       "installPath": ".claude/rules/aws-tagging-policy",
       "matchedOn": [
         "aws",
@@ -121,7 +121,7 @@
       ]
     }
   },
-  "syncedAt": "2026-11-29T08:05:45.815Z",
+  "syncedAt": "2026-11-29T09:26:52.416Z",
   "facts": [
     "aws",
     "backstage",
